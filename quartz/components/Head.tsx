@@ -93,6 +93,14 @@ export default (() => {
         <meta name="description" content={description} />
         <meta name="generator" content="Quartz" />
 
+        {/* 站点默认深色：仅首次访问（用户没手动切过主题）时预置 dark。
+            必须放在 darkmode 的内联脚本之前执行；用户切换后 localStorage 有值，此处不再干预。 */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{if(localStorage.getItem("theme")===null){localStorage.setItem("theme","dark")}}catch(e){}`,
+          }}
+        />
+
         {/* 内容防护脚本：禁右键/选中/复制/保存/打印，代码块内放行以便复制代码。
             自己调试可在 URL 加 ?unlock 临时关闭。详见 quartz/static/protect.js */}
         <script src={joinSegments(baseDir, "static/protect.js")} defer data-persist></script>

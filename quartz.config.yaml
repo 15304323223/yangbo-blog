@@ -28,26 +28,28 @@ configuration:
       body: Noto Sans SC
       code: JetBrains Mono
     colors:
+      # 浅色模式：偏冷的蓝灰，和深色版同一套色相，切换时不跳脱
       lightMode:
         light: "#ffffff"
-        lightgray: "#f2f4f7"
-        gray: "#8b949e"
-        darkgray: "#3d4451"
-        dark: "#1f2328"
-        secondary: "#1f6feb"
-        tertiary: "#0d9488"
-        highlight: rgba(31, 111, 235, 0.12)
-        textHighlight: "#fff3a388"
+        lightgray: "#eef2f8"
+        gray: "#8492a8"
+        darkgray: "#3a465c"
+        dark: "#182234"
+        secondary: "#0e7490"
+        tertiary: "#3b5bdb"
+        highlight: rgba(14, 116, 144, 0.10)
+        textHighlight: "#fff0b388"
+      # 深色模式（站点默认）：深蓝灰底 + 青蓝主色
       darkMode:
-        light: "#16181d"
-        lightgray: "#252932"
-        gray: "#7d8590"
-        darkgray: "#c9d1d9"
-        dark: "#e6edf3"
-        secondary: "#58a6ff"
-        tertiary: "#2dd4bf"
-        highlight: rgba(88, 166, 255, 0.15)
-        textHighlight: "#b3aa0288"
+        light: "#0b1020"
+        lightgray: "#172033"
+        gray: "#8b97b3"
+        darkgray: "#c3cee3"
+        dark: "#eef3fc"
+        secondary: "#4dd8ee"
+        tertiary: "#6ea8ff"
+        highlight: rgba(77, 216, 238, 0.13)
+        textHighlight: "#c9a22788"
 
 plugins:
   - source: "@quartz-community/created-modified-date"
